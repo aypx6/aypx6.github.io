@@ -2,9 +2,9 @@
 
 **B.Tech (AI & ML) Student · 3rd Year · ICFAI University, Dehradun**
 
-- **Email:** [ayushmanpandey39@gmail.com](mailto:ayushmanpandey39@gmail.com)
+- **Email:** [aypx06@gmail.com](mailto:aypx0639@gmail.com)
 - **Phone:** +91 95197 07377
-- **GitHub:** [https://github.com/imap6](https://github.com/imap6)
+- **GitHub:** [https://github.com/aypx6](https://github.com/imap6)
 - **LinkedIn:** [https://www.linkedin.com/in/ayushman-pandey-14488630a/](https://www.linkedin.com/in/ayushman-pandey-14488630a/)
 - **Website:** [https://aypx6.github.io](https://aypx6.github.io)
 
