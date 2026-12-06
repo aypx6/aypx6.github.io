@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayushman Pandey — B.Tech AI & ML Student. Portfolio showcasing Machine Learning, Artificial Neural Networks, Computer Vision, SQL, Power BI, and Tableau projects." />
+  <meta name="author" content="Ayushman Pandey" />
+  <meta property="og:title" content="Ayushman Pandey | AI & ML Portfolio" />
+  <meta property="og:description" content="B.Tech AI & ML student building practical machine learning, computer vision, and data analytics solutions." />
+  <meta property="og:type" content="website" />
+  <title>Ayushman Pandey — AI &amp; ML Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Ayushman Pandey Home">
+        <span class="brand-mark" aria-hidden="true">AP</span>
+        <span class="brand-text">
+          <span class="brand-name">Ayushman Pandey</span>
+          <span class="brand-role">AI &amp; ML · Data Analytics</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle light or dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech (AI &amp; ML) · 3rd Year · ICFAI University, Dehradun</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-text">Ayushman Pandey</span>.
+            <span class="hero-subtitle-line">Turning data &amp; neural models into practical solutions.</span>
+          </h1>
+
+          <p class="hero-description">
+            B.Tech AI &amp; ML student with a strong foundation in Artificial Intelligence, Machine Learning,
+            Computer Vision, and Data Analytics. Skilled in Python-based analysis with Pandas, NumPy, and Matplotlib,
+            alongside SQL databases and BI dashboards.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="https://github.com/imap6" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/ayushman-pandey-14488630a/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Academic and project summary">
+            <div class="metric-item">
+              <span class="metric-value">8.5<span class="metric-unit">/10</span></span>
+              <span class="metric-label">Current CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4</span>
+              <span class="metric-label">ML &amp; Data Projects</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">3</span>
+              <span class="metric-label">Verified Certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Interactive Profile Console">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="console-tabs" role="tablist" aria-label="Console view">
+              <button type="button" class="console-tab active" role="tab" aria-selected="true" data-console-tab="profile">
+                profile.json
+              </button>
+              <button type="button" class="console-tab" role="tab" aria-selected="false" data-console-tab="classifier">
+                ann_demo.py
+              </button>
+            </div>
+          </div>
+
+          <div class="console-body">
+            <div class="console-panel active" id="panel-profile" role="tabpanel">
+<pre class="code-block"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Ayushman Pandey"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech (AI &amp; ML) · 3rd Year"</span>,
+  <span class="tok-key">"university"</span>: <span class="tok-str">"ICFAI University, Dehradun"</span>,
+  <span class="tok-key">"cgpa"</span>: <span class="tok-num">8.5</span>,
+  <span class="tok-key">"focus"</span>: [
+    <span class="tok-str">"Artificial Neural Networks"</span>,
+    <span class="tok-str">"Computer Vision (OpenCV)"</span>,
+    <span class="tok-str">"SQL &amp; BI Dashboards"</span>
+  ],
+  <span class="tok-key">"languages"</span>: [<span class="tok-str">"English"</span>, <span class="tok-str">"Hindi"</span>],
+  <span class="tok-key">"github"</span>: <span class="tok-str">"github.com/imap6"</span>
+<span class="tok-brace">}</span></code></pre>
+            </div>
+
+            <div class="console-panel" id="panel-classifier" role="tabpanel" hidden>
+              <div class="demo-intro">
+                <span class="demo-badge">Interactive Concept Demo</span>
+                <p>Explore how morphological features feed a Sigmoid classifier (inspired by the Fruit Classification ANN &amp; CV projects).</p>
+              </div>
+              <div class="slider-group">
+                <label class="slider-row">
+                  <span>Redness <strong id="val-redness">0.82</strong></span>
+                  <input type="range" id="inp-redness" min="0" max="1" step="0.01" value="0.82" />
+                </label>
+                <label class="slider-row">
+                  <span>Roundness <strong id="val-roundness">0.78</strong></span>
+                  <input type="range" id="inp-roundness" min="0" max="1" step="0.01" value="0.78" />
+                </label>
+                <label class="slider-row">
+                  <span>Smoothness <strong id="val-smoothness">0.74</strong></span>
+                  <input type="range" id="inp-smoothness" min="0" max="1" step="0.01" value="0.74" />
+                </label>
+                <label class="slider-row">
+                  <span>Relative Size <strong id="val-size">0.68</strong></span>
+                  <input type="range" id="inp-size" min="0" max="1" step="0.01" value="0.68" />
+                </label>
+              </div>
+              <div class="demo-output">
+                <div>
+                  <span class="demo-label">Sigmoid σ(z) Output</span>
+                  <div class="demo-bar-track">
+                    <div class="demo-bar-fill" id="demo-bar"></div>
+                  </div>
+                </div>
+                <div class="demo-prediction">
+                  <span id="demo-score" class="mono">0.91</span>
+                  <span id="demo-class" class="pred-pill pred-apple">Apple</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01 // ABOUT</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-narrative">
+            <p class="lead-text">
+              I am a 3rd-year <strong>B.Tech AI &amp; ML</strong> student at <strong>ICFAI University, Dehradun</strong>
+              with a strong foundation in Artificial Intelligence, Machine Learning, and analytical problem-solving.
+            </p>
+            <p>
+              Passionate about applying AI/ML technologies to real-world problems, I enjoy building end-to-end,
+              data-driven solutions—from writing neural networks with forward propagation and backpropagation from scratch
+              in NumPy, to building OpenCV image pipelines, transforming datasets in SQL, and crafting interactive
+              dashboards in Power BI and Tableau.
+            </p>
+            <div class="soft-skills-wrap">
+              <h3>Core Strengths &amp; Languages</h3>
+              <ul class="pill-list">
+                <li>Problem Solving &amp; Analytical Thinking</li>
+                <li>Teamwork &amp; Collaboration</li>
+                <li>Adaptability &amp; Quick Learning</li>
+                <li>Communication Skills</li>
+                <li>English</li>
+                <li>Hindi</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-highlights">
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </div>
+              <h3>AI &amp; Neural Modeling</h3>
+              <p>Hands-on implementation of ANNs, ReLU/Sigmoid activations, binary cross-entropy loss, backpropagation, and model evaluation metrics.</p>
+            </div>
+            <div class="card highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3>Data &amp; BI Analytics</h3>
+              <p>Data preparation, SQL transformations, and interactive KPI reporting using Pandas, NumPy, Matplotlib, Power BI, and Tableau.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02 // STACK</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Tools, languages, databases, and concepts I use across machine learning and analytics workflows.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">01</span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>C</li>
+              <li>C++</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">02</span>
+              <h3>ML / AI</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Machine Learning</li>
+              <li>ANN</li>
+              <li>Computer Vision</li>
+              <li>Deep Learning</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">03</span>
+              <h3>Data Analysis &amp; BI</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+              <li>Excel</li>
+              <li>Power BI</li>
+              <li>Tableau</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">04</span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="chip-list">
+              <li>MySQL</li>
+              <li>MS SQL Server</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">05</span>
+              <h3>Core Concepts</h3>
+            </div>
+            <ul class="chip-list">
+              <li>DSA</li>
+              <li>OOP</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-tag mono">06</span>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>LinkedIn</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-index">03 // WORK</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Practical implementations spanning Neural Networks, Computer Vision, SQL, and Business Intelligence.</p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="ml">AI &amp; ML (2)</button>
+            <button type="button" class="filter-btn" data-filter="data">Data &amp; BI (2)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-category="ml">
+            <div class="project-top">
+              <span class="category-badge">AI &amp; Neural Networks</span>
+              <span class="project-num mono">P01</span>
+            </div>
+            <h3 class="project-title">Fruit Classification using ANN</h3>
+            <p class="project-summary">
+              Developed an Artificial Neural Network binary classifier to distinguish fruit samples as Apple or Not Apple
+              using morphological features including redness, roundness, smoothness, and size.
+            </p>
+            <ul class="project-bullets">
+              <li>Implemented forward propagation, ReLU and Sigmoid activation functions, binary cross-entropy loss, and backpropagation.</li>
+              <li>Evaluated classifier performance using accuracy, precision, recall, F1-score, and confusion matrix.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>Features (4)</span>
+              <span>ReLU / Sigmoid</span>
+              <span>Backprop + BCE</span>
+              <span>Confusion Matrix</span>
+            </div>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Scikit-learn</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-category="ml">
+            <div class="project-top">
+              <span class="category-badge">Computer Vision</span>
+              <span class="project-num mono">P02</span>
+            </div>
+            <h3 class="project-title">Fruit Classification using Computer Vision</h3>
+            <p class="project-summary">
+              Built an end-to-end computer vision pipeline on the Fruits-360 dataset to extract visual features from
+              raw fruit images and classify samples as Apple or Not Apple.
+            </p>
+            <ul class="project-bullets">
+              <li>Applied OpenCV for image preprocessing, segmentation, contour detection, and feature extraction.</li>
+              <li>Extracted redness, roundness, smoothness, and relative fruit size for a single-neuron classifier.</li>
+              <li>Incorporated AHP-based feature initialization and benchmarked results against Logistic Regression.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>Fruits-360</span>
+              <span>OpenCV Contours</span>
+              <span>AHP Init</span>
+              <span>ANN vs LogReg</span>
+            </div>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>OpenCV</li>
+              <li>ANN</li>
+              <li>AHP</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-category="data">
+            <div class="project-top">
+              <span class="category-badge">Business Intelligence</span>
+              <span class="project-num mono">P03</span>
+            </div>
+            <h3 class="project-title">Power BI Data Analysis Dashboard</h3>
+            <p class="project-summary">
+              Designed and built an interactive Power BI dashboard for analyzing business data, surfacing key metrics,
+              and uncovering actionable trends and operational patterns.
+            </p>
+            <ul class="project-bullets">
+              <li>Performed end-to-end data preparation and cleaning from Excel datasets.</li>
+              <li>Created interactive KPIs, charts, slicers, and dynamic filters for multi-dimensional exploration.</li>
+              <li>Structured views to support fast executive interpretation of core business metrics.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>Excel Source</span>
+              <span>Data Prep</span>
+              <span>KPI Modeling</span>
+              <span>Interactive Filters</span>
+            </div>
+            <ul class="tech-list">
+              <li>Power BI</li>
+              <li>Excel</li>
+              <li>Data Visualization</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card" data-category="data">
+            <div class="project-top">
+              <span class="category-badge">SQL &amp; Data Analytics</span>
+              <span class="project-num mono">P04</span>
+            </div>
+            <h3 class="project-title">Student Depression Analysis</h3>
+            <p class="project-summary">
+              Analyzed a student wellbeing dataset using SQL and Tableau to investigate correlations across academic
+              pressure, study satisfaction, sleep duration, dietary habits, financial stress, and depression.
+            </p>
+            <ul class="project-bullets">
+              <li>Executed SQL queries for data transformation, categorical grouping, gender standardization, age-group creation, and column-level analysis.</li>
+              <li>Connected processed tables to Tableau to build visual stories exploring key student risk factors.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>Raw Dataset</span>
+              <span>SQL Cleaning</span>
+              <span>Age/Category Groups</span>
+              <span>Tableau Visuals</span>
+            </div>
+            <ul class="tech-list">
+              <li>SQL</li>
+              <li>Tableau</li>
+              <li>Data Transformation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container split-section">
+        <div>
+          <div class="section-header">
+            <span class="section-index">04 // ACADEMICS</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="card timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-meta">
+                <span class="timeline-date mono">2024 – Present</span>
+                <span class="timeline-badge">CGPA: 8.5 / 10 · 3rd Year</span>
+              </div>
+              <h3>B.Tech. (Artificial Intelligence &amp; Machine Learning)</h3>
+              <p class="timeline-org">ICFAI University, Dehradun</p>
+              <p class="timeline-desc">
+                Coursework and applied projects in Machine Learning, Artificial Neural Networks, Computer Vision,
+                Database Management Systems, Data Structures &amp; Algorithms, and Object-Oriented Programming.
+              </p>
+            </article>
+
+            <article class="card timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-meta">
+                <span class="timeline-date mono">2022 – 2024</span>
+                <span class="timeline-badge">Senior Secondary</span>
+              </div>
+              <h3>Senior Secondary Education</h3>
+              <p class="timeline-org">Techno India Group Public School</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="certifications">
+          <div class="section-header">
+            <span class="section-index">05 // CREDENTIALS</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+
+          <div class="cert-list">
+            <article class="card cert-card">
+              <div class="cert-year mono">2025</div>
+              <div class="cert-info">
+                <h3>The Joy of Computing using Python</h3>
+                <p>NPTEL</p>
+              </div>
+            </article>
+
+            <article class="card cert-card">
+              <div class="cert-year mono">2025</div>
+              <div class="cert-info">
+                <h3>Fuzzy Sets, Logic and Systems &amp; Applications</h3>
+                <p>NPTEL</p>
+              </div>
+            </article>
+
+            <article class="card cert-card">
+              <div class="cert-year mono">2026</div>
+              <div class="cert-info">
+                <h3>Data Analyst Bootcamp by Krish Naik</h3>
+                <p>Udemy</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">06 // CONNECT</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Open to AI/ML internships, data analytics projects, and collaborative research opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="card contact-card">
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:ayushmanpandey39@gmail.com" class="contact-value">ayushmanpandey39@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="ayushmanpandey39@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <div class="card contact-card">
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919519707377" class="contact-value">+91 95197 07377</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+91 95197 07377" aria-label="Copy phone number">
+                Copy
+              </button>
+            </div>
+
+            <a href="https://github.com/imap6" target="_blank" rel="noopener noreferrer" class="card contact-card contact-link-card">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/imap6</span>
+              </div>
+              <span class="arrow-chip" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/ayushman-pandey-14488630a/" target="_blank" rel="noopener noreferrer" class="card contact-card contact-link-card">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">ayushman-pandey-14488630a</span>
+              </div>
+              <span class="arrow-chip" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <form class="card contact-form" id="contact-form">
+            <h3>Send a Quick Message</h3>
+            <p class="form-note">Opens your default mail client addressed to ayushmanpandey39@gmail.com.</p>
+            <div class="form-field">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-field">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Internship / Project Collaboration" required />
+            </div>
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Ayushman, I came across your portfolio..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ayushman Pandey. Built for GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
