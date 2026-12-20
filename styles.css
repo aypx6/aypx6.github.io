@@ -987,67 +987,6 @@ html[data-theme='light'] .filter-btn.active {
   color: var(--text-muted);
 }
 
-.more-repos {
-  margin-top: 2.25rem;
-}
-
-.more-repos-title {
-  margin: 0 0 1rem;
-  font-size: 0.92rem;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  font-family: var(--font-mono);
-}
-
-.more-repos-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-}
-
-.mini-repo-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  padding: 1.15rem 1.25rem;
-  text-decoration: none;
-  color: inherit;
-}
-
-.mini-repo-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-}
-
-.mini-repo-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.mini-repo-name {
-  font-family: var(--font-mono);
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.mini-repo-desc {
-  margin: 0;
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-}
-
-.mini-repo-lang {
-  margin-top: auto;
-  padding-top: 0.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--accent-bright);
-}
-
 /* Education & Certifications */
 .split-section {
   display: grid;
@@ -1314,8 +1253,7 @@ a.contact-value:hover {
     grid-template-columns: 1fr;
   }
 
-  .skills-grid,
-  .more-repos-grid {
+  .skills-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -1330,8 +1268,7 @@ a.contact-value:hover {
   }
 
   .projects-grid,
-  .skills-grid,
-  .more-repos-grid {
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 
