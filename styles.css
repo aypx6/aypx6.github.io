@@ -492,7 +492,6 @@ html[data-theme='light'] .btn-primary {
   border: 1px solid transparent;
   background: transparent;
   color: var(--text-muted);
-  cursor: pointer;
   transition: all 0.2s ease;
 }
 
@@ -519,122 +518,6 @@ html[data-theme='light'] .btn-primary {
 .tok-key { color: var(--accent-secondary); }
 .tok-str { color: var(--accent-bright); }
 .tok-num { color: var(--warning); }
-
-.demo-intro {
-  margin-bottom: 1rem;
-}
-
-.demo-badge {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--accent-bright);
-  background: var(--accent-soft);
-  padding: 0.18rem 0.5rem;
-  border-radius: 999px;
-  margin-bottom: 0.45rem;
-}
-
-.demo-intro p {
-  margin: 0;
-  font-size: 0.84rem;
-  color: var(--text-secondary);
-}
-
-.slider-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-bottom: 1.15rem;
-}
-
-.slider-row {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-}
-
-.slider-row span {
-  display: flex;
-  justify-content: space-between;
-}
-
-.slider-row strong {
-  font-family: var(--font-mono);
-  color: var(--text);
-}
-
-.slider-row input[type='range'] {
-  width: 100%;
-  accent-color: var(--accent);
-  cursor: pointer;
-}
-
-.demo-output {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem;
-  border-radius: var(--radius-md);
-  background: var(--surface-subtle);
-  border: 1px solid var(--border);
-}
-
-.demo-output > div:first-child {
-  flex: 1;
-}
-
-.demo-label {
-  display: block;
-  font-size: 0.74rem;
-  color: var(--text-muted);
-  margin-bottom: 0.35rem;
-}
-
-.demo-bar-track {
-  height: 8px;
-  border-radius: 999px;
-  background: var(--border);
-  overflow: hidden;
-}
-
-.demo-bar-fill {
-  height: 100%;
-  width: 91%;
-  background: var(--accent);
-  border-radius: 999px;
-  transition: width 0.2s ease, background-color 0.2s ease;
-}
-
-.demo-prediction {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.pred-pill {
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 0.26rem 0.65rem;
-  border-radius: 999px;
-}
-
-.pred-apple {
-  background: var(--accent-soft);
-  color: var(--accent-bright);
-  border: 1px solid rgba(16, 185, 129, 0.35);
-}
-
-.pred-other {
-  background: rgba(245, 158, 11, 0.14);
-  color: var(--warning);
-  border: 1px solid rgba(245, 158, 11, 0.35);
-}
 
 /* Section Headers */
 .section-header {

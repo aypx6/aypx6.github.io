@@ -124,5 +124,5 @@ This GitHub Pages site (`aypx6.github.io`) is served directly from `index.html`:
 
 - `index.html` — Semantic portfolio webpage
 - `styles.css` — Responsive dark/light theme styling
-- `script.js` — Theme switcher, interactive ANN concept demo, project filters, clipboard copy helpers, and mailto form
+- `script.js` — Theme switcher, project filters, clipboard copy helpers, and mailto form
 - `.nojekyll` — Ensures GitHub Pages serves static files directly without Jekyll processing

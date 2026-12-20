@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -151,23 +151,18 @@
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Interactive Profile Console">
+        <aside class="hero-card" aria-label="Profile Console">
           <div class="console-header">
             <div class="console-dots" aria-hidden="true">
               <span></span><span></span><span></span>
             </div>
-            <div class="console-tabs" role="tablist" aria-label="Console view">
-              <button type="button" class="console-tab active" role="tab" aria-selected="true" data-console-tab="profile">
-                profile.json
-              </button>
-              <button type="button" class="console-tab" role="tab" aria-selected="false" data-console-tab="classifier">
-                ann_demo.py
-              </button>
+            <div class="console-tabs">
+              <span class="console-tab active">profile.json</span>
             </div>
           </div>
 
           <div class="console-body">
-            <div class="console-panel active" id="panel-profile" role="tabpanel">
+            <div class="console-panel active" id="panel-profile">
 <pre class="code-block"><code><span class="tok-brace">{</span>
   <span class="tok-key">"name"</span>: <span class="tok-str">"Ayushman Pandey"</span>,
   <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech (AI &amp; ML) · 3rd Year"</span>,
@@ -182,43 +177,6 @@
   <span class="tok-key">"languages"</span>: [<span class="tok-str">"English"</span>, <span class="tok-str">"Hindi"</span>],
   <span class="tok-key">"github"</span>: <span class="tok-str">"github.com/aypx6"</span>
 <span class="tok-brace">}</span></code></pre>
-            </div>
-
-            <div class="console-panel" id="panel-classifier" role="tabpanel" hidden>
-              <div class="demo-intro">
-                <span class="demo-badge">Interactive Concept Demo</span>
-                <p>Explore how morphological features feed a Sigmoid classifier (inspired by the Fruit Classification CV &amp; ANN project).</p>
-              </div>
-              <div class="slider-group">
-                <label class="slider-row">
-                  <span>Redness <strong id="val-redness">0.82</strong></span>
-                  <input type="range" id="inp-redness" min="0" max="1" step="0.01" value="0.82" />
-                </label>
-                <label class="slider-row">
-                  <span>Roundness <strong id="val-roundness">0.78</strong></span>
-                  <input type="range" id="inp-roundness" min="0" max="1" step="0.01" value="0.78" />
-                </label>
-                <label class="slider-row">
-                  <span>Smoothness <strong id="val-smoothness">0.74</strong></span>
-                  <input type="range" id="inp-smoothness" min="0" max="1" step="0.01" value="0.74" />
-                </label>
-                <label class="slider-row">
-                  <span>Relative Size <strong id="val-size">0.68</strong></span>
-                  <input type="range" id="inp-size" min="0" max="1" step="0.01" value="0.68" />
-                </label>
-              </div>
-              <div class="demo-output">
-                <div>
-                  <span class="demo-label">Sigmoid σ(z) Output</span>
-                  <div class="demo-bar-track">
-                    <div class="demo-bar-fill" id="demo-bar"></div>
-                  </div>
-                </div>
-                <div class="demo-prediction">
-                  <span id="demo-score" class="mono">0.91</span>
-                  <span id="demo-class" class="pred-pill pred-apple">Apple</span>
-                </div>
-              </div>
             </div>
           </div>
         </aside>
@@ -923,6 +881,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
