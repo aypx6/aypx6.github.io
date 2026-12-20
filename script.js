@@ -201,7 +201,7 @@
       const message = document.getElementById('sender-message')?.value.trim() || '';
 
       const body = `Hi Ayushman,\n\n${message}\n\nBest regards,\n${name}`;
-      const mailtoUrl = `mailto:ayushmanpandey39@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mailtoUrl = `mailto:aypx06@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       window.location.href = mailtoUrl;
       showToast('Opening your email client...');
     });

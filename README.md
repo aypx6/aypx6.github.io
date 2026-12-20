@@ -2,9 +2,9 @@
 
 **B.Tech (AI & ML) Student · 3rd Year · ICFAI University, Dehradun**
 
-- **Email:** [aypx06@gmail.com](mailto:aypx0639@gmail.com)
+- **Email:** [aypx06@gmail.com](mailto:aypx06@gmail.com)
 - **Phone:** +91 95197 07377
-- **GitHub:** [https://github.com/aypx6](https://github.com/imap6)
+- **GitHub:** [https://github.com/aypx6](https://github.com/aypx6)
 - **LinkedIn:** [https://www.linkedin.com/in/ayushman-pandey-14488630a/](https://www.linkedin.com/in/ayushman-pandey-14488630a/)
 - **Website:** [https://aypx6.github.io](https://aypx6.github.io)
 
@@ -12,7 +12,7 @@
 
 ## About Me
 
-B.Tech AI & ML student with a strong foundation in Artificial Intelligence, Machine Learning, and problem-solving skills. Passionate about applying AI/ML technologies to real-world problems and developing practical, data-driven solutions. Skilled in Python-based data analysis using Pandas, NumPy, and Matplotlib, with experience working with MySQL databases.
+B.Tech AI & ML student with a strong foundation in Artificial Intelligence, Machine Learning, and problem-solving skills. Passionate about applying AI/ML technologies to real-world problems and developing practical, data-driven solutions. Skilled in Python-based data analysis using Pandas, NumPy, and Matplotlib, with experience working with MySQL, MS SQL Server (T-SQL), and SQLite databases.
 
 ---
 
@@ -29,12 +29,12 @@ B.Tech AI & ML student with a strong foundation in Artificial Intelligence, Mach
 
 | Category | Skills |
 | :--- | :--- |
-| **Programming** | Python, C, C++ |
-| **ML / AI** | Machine Learning, ANN, Computer Vision, Deep Learning |
-| **Data Analysis & BI** | Pandas, NumPy, Matplotlib, Excel, Power BI, Tableau |
-| **Databases** | MySQL, MS SQL Server, SQL |
-| **Core Concepts** | DSA, OOP |
-| **Tools & Platforms** | Git, GitHub, VS Code, LinkedIn |
+| **Programming** | Python, SQL, C, C++, HTML/CSS/JS |
+| **Data Analysis & BI** | Pandas, NumPy, Matplotlib, Power BI, DAX, Tableau, Excel |
+| **Databases** | MySQL, MS SQL Server (T-SQL), SQLite |
+| **Tools & Platforms** | FastAPI, React, Vite, Tailwind, WebSockets, Docker, pytest, Git, GitHub |
+| **ML / AI** | PyTorch, Hugging Face, Scikit-learn, OpenCV, ANN, NLP, Deep Learning |
+| **Core Concepts** | DSA, OOP, AHP, TOPSIS |
 
 ### Soft Skills & Languages
 
@@ -48,30 +48,65 @@ B.Tech AI & ML student with a strong foundation in Artificial Intelligence, Mach
 
 ## Projects
 
-### 1. Fruit Classification using ANN
-**Tech Stack:** `Python` · `NumPy` · `Pandas` · `Scikit-learn`
-- Developed an ANN-based binary classifier to classify fruit samples as **Apple** or **Not Apple** using features such as redness, roundness, smoothness, and size.
-- Implemented forward propagation, ReLU and Sigmoid activation functions, binary cross-entropy loss, and backpropagation.
-- Evaluated the model using accuracy, precision, recall, F1-score, and confusion matrix.
+### 1. Computer Vision Agent (CVA Studio)
+**Tech Stack:** `FastAPI` · `React` · `Vite` · `Tailwind` · `PyTorch` · `OpenCV` · `WebSockets` · `Docker` · `pytest`  
+**Repo:** [github.com/aypx6/ComputerVisionAgent](https://github.com/aypx6/ComputerVisionAgent)
+- Open-vocabulary vision microservice & React studio UI orchestrating Florence-2-base-ft, Grounding DINO, and RT-DETR with lazy loading, 2×2 overlapping tiling, TTA, crop zoom verify, and CPU OOM fallback.
+- Live camera tracking (`WS /camera/ws`) with forward-backward Lucas-Kanade optical flow, a 6-state Kalman filter, Hungarian IoU association, and episodic scene memory.
+- Per-IP rate limiting, stream guardrails, multi-stage CPU/GPU Docker Compose deployment, and 60 passing pytest tests.
 
-### 2. Fruit Classification using Computer Vision
-**Tech Stack:** `Python` · `OpenCV` · `ANN`
-- Developed a computer vision pipeline using the **Fruits-360** dataset to classify fruits as **Apple** or **Not Apple**.
-- Used OpenCV for image preprocessing, segmentation, contour detection, and feature extraction.
-- Extracted redness, roundness, smoothness, and relative fruit size from images and used a single-neuron classifier for prediction.
-- Incorporated AHP-based feature initialization and compared the trained model with Logistic Regression.
+### 2. CV Evaluation Framework (`cv_evaluator`)
+**Tech Stack:** `Python` · `FastAPI` · `PyTorch` · `NumPy` · `SQLite` · `Docker` · `pytest`  
+**Repo:** [github.com/aypx6/cv_evaluator](https://github.com/aypx6/cv_evaluator)
+- Containerized FastAPI and SQLite HR decision-support web app parsing PDF/DOCX/TXT resumes (with Tesseract OCR) using AHP eigenvector weighting (`CR <= 0.10`), TOPSIS scoring, and hurdle cutoffs.
+- STAR/CAR bullet scoring, timeline/skill-recency parsing, SSRF-safe GitHub verification, and an offline PyTorch/NumPy subword semantic alignment engine.
+- Blind screening, multi-reviewer calibration, audit logging, optional RBAC auth, and 41 passing pytest unit and API integration tests.
 
-### 3. Power BI Data Analysis Dashboard
-**Tech Stack:** `Power BI` · `Excel`
-- Developed an interactive Power BI dashboard for analyzing and visualizing business data.
-- Performed data preparation and created interactive KPIs, charts, filters, and visualizations to identify trends and patterns.
-- Designed the dashboard to support data exploration and interpretation of key business metrics.
+### 3. Fruit Classification via Computer Vision & ANN
+**Tech Stack:** `Python` · `OpenCV` · `NumPy` · `Scikit-learn` · `AHP`
+- Built an OpenCV preprocessing, segmentation, and contour-extraction pipeline on the Fruits-360 dataset to extract morphological features (redness, roundness, smoothness, size).
+- Implemented a scratch NumPy ANN (ReLU, Sigmoid, binary cross-entropy, backpropagation) with AHP initialization and benchmarked against Logistic Regression using F1-score and confusion matrix.
 
-### 4. Student Depression Analysis
-**Tech Stack:** `SQL` · `Tableau`
-- Analyzed a student dataset using SQL to investigate distributions across academic pressure, study satisfaction, sleep duration, dietary habits, financial stress, and depression.
-- Used SQL for data transformation, categorical grouping, gender standardization, age-group creation, and column-level analysis.
-- Connected the processed data with Tableau to create visualizations and explore relationships between student characteristics and depression-related factors.
+### 4. Scopus Research Problem Discovery & BI
+**Tech Stack:** `Python` · `Scikit-learn` · `Pandas` · `NLP` · `Power BI`  
+**Repo:** [github.com/aypx6/Scopus_Analysis](https://github.com/aypx6/Scopus_Analysis)
+- Built an NLP clustering pipeline (TF-IDF, Truncated SVD, K-Means) on Scopus bibliographic datasets (Title, Abstract, Keywords) with automated `k`-selection via Silhouette Score and Davies-Bouldin Index.
+- Exported cluster summaries and keyword trends into a 2-page Power BI dashboard (Overview & Research Landscape).
+
+### 5. Loan Default Data Analysis
+**Tech Stack:** `Power BI` · `DAX`  
+**Repo:** [github.com/aypx6/Loan_Data_Analysis](https://github.com/aypx6/Loan_Data_Analysis)
+- Analyzed 255,347 borrower loan records across 19 risk features in a 3-page Power BI report (Loan Default & Overview, Applicant Demographics & Financial Profile, Financial Risk Metrics).
+
+### 6. Store Inventory & Demand Analytics
+**Tech Stack:** `MS SQL Server (T-SQL)` · `Power BI` · `DAX`  
+**Repo:** [github.com/aypx6/Store_Data_Analysis](https://github.com/aypx6/Store_Data_Analysis)
+- Cleaned Test/Production inventory tables in T-SQL (remapping invalid product IDs and checking missing dates) and built a 2-page Power BI P&L and supply-shortage dashboard.
+
+### 7. Housing Data Analysis
+**Tech Stack:** `Power BI` · `DAX` · `Excel`  
+**Repo:** [github.com/aypx6/Housing_Data_Analysis](https://github.com/aypx6/Housing_Data_Analysis)
+- Analyzed 100,000 Danish property transactions in a 3-page Power BI report (House Market Overview, Sales Performance, House Type Analysis) with YoY/YTD DAX measures and macroeconomic indicators.
+
+### 8. Student Depression Data Analysis
+**Tech Stack:** `MS SQL Server (T-SQL)` · `Tableau`  
+**Repo:** [github.com/aypx6/Student_Depression_Data_Analysis](https://github.com/aypx6/Student_Depression_Data_Analysis)
+- Prepared 502 student survey records with 4 ordered SQL Server scripts and built a 5-worksheet Tableau dashboard on academic stress and lifestyle factors.
+
+### 9. UPI Transactions Analytics Dashboard
+**Tech Stack:** `Power BI` · `Excel`  
+**Repo:** [github.com/aypx6/UPI_Transactions_Analysis](https://github.com/aypx6/UPI_Transactions_Analysis)
+- Built an interactive Power BI dashboard on 20,000 UPI transactions featuring a bookmark switcher, 10 slicers, and a conditional-formatted city-by-currency matrix.
+
+### 10. Insurance Data Analysis (Prism Insurance)
+**Tech Stack:** `Power BI` · `Excel` · `DAX`  
+**Repo:** [github.com/aypx6/Insurance_Data_Analysis](https://github.com/aypx6/Insurance_Data_Analysis)
+- Built a 2-page executive Power BI dashboard on 10,000 deduplicated insurance policies (10,004 raw rows) and 97 customer feedback records.
+
+### Additional Repositories
+- **[aypx6.github.io](https://github.com/aypx6/aypx6.github.io)** — This responsive dark/light static developer portfolio site (`HTML`, `CSS`, `JavaScript`).
+- **[Monthly-Expense-Tracker](https://github.com/aypx6/Monthly-Expense-Tracker)** — Monthly expense tracker built with `Python` and `SQLite`.
+- **[stack-commands](https://github.com/aypx6/stack-commands)** — Interactive `C++` stack implementation with customizable capacity.
 
 ---
 
