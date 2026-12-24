@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ayushman Pandey — B.Tech AI & ML Student. Portfolio showcasing Computer Vision, NLP, Artificial Neural Networks, FastAPI/React/Docker AI systems, SQL (T-SQL), Power BI, and Tableau projects." />
+  <meta name="description" content="Ayushman Pandey — B.Tech AI & ML Student in Dehradun, India. Portfolio showcasing VisionLab, DupFinder, Computer Vision, NLP, FastAPI/React/TypeScript/Docker systems, SQL (T-SQL), Power BI, and Tableau projects." />
   <meta name="author" content="Ayushman Pandey" />
   <meta property="og:title" content="Ayushman Pandey | AI & ML Portfolio" />
   <meta property="og:description" content="B.Tech AI & ML student building practical computer vision, NLP, decision-support, and data analytics solutions." />
@@ -137,7 +137,7 @@
               <span class="metric-label">Current CGPA</span>
             </div>
             <div class="metric-item">
-              <span class="metric-value">10</span>
+              <span class="metric-value">12</span>
               <span class="metric-label">Featured Projects</span>
             </div>
             <div class="metric-item">
@@ -167,11 +167,13 @@
   <span class="tok-key">"name"</span>: <span class="tok-str">"Ayushman Pandey"</span>,
   <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech (AI &amp; ML) · 3rd Year"</span>,
   <span class="tok-key">"university"</span>: <span class="tok-str">"ICFAI University, Dehradun"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Dehradun, India"</span>,
   <span class="tok-key">"cgpa"</span>: <span class="tok-num">8.5</span>,
+  <span class="tok-key">"open_to"</span>: <span class="tok-str">"Internships &amp; Collaboration"</span>,
   <span class="tok-key">"focus"</span>: [
     <span class="tok-str">"Computer Vision &amp; Open-Vocab Models"</span>,
     <span class="tok-str">"NLP, ANN &amp; AHP/TOPSIS Systems"</span>,
-    <span class="tok-str">"FastAPI · React · Docker"</span>,
+    <span class="tok-str">"TypeScript · FastAPI · React · Docker"</span>,
     <span class="tok-str">"T-SQL, Power BI &amp; Tableau"</span>
   ],
   <span class="tok-key">"languages"</span>: [<span class="tok-str">"English"</span>, <span class="tok-str">"Hindi"</span>],
@@ -199,7 +201,8 @@
             </p>
             <p>
               Passionate about applying AI/ML technologies to real-world problems and developing practical, data-driven
-              solutions. My recent work ranges from an open-vocabulary computer vision studio (<strong>CVA Studio</strong>)
+              solutions. My recent work ranges from an interactive Computer Vision learning studio (<strong>VisionLab</strong>),
+              an exact SHA-256 media deduplicator (<strong>DupFinder</strong>), an open-vocabulary vision agent (<strong>CVA Studio</strong>),
               and a containerized AHP/TOPSIS HR decision-support platform (<strong>cv_evaluator</strong>), to scratch
               NumPy neural networks, Scopus NLP topic clustering, and multi-page Power BI and Tableau dashboards backed
               by MySQL and MS SQL Server (T-SQL).
@@ -261,6 +264,7 @@
             </div>
             <ul class="chip-list">
               <li>Python</li>
+              <li>TypeScript</li>
               <li>SQL</li>
               <li>C</li>
               <li>C++</li>
@@ -325,8 +329,10 @@
               <li>WebSockets</li>
               <li>Docker</li>
               <li>pytest</li>
+              <li>Vitest</li>
               <li>Git</li>
               <li>GitHub</li>
+              <li>GitHub Actions</li>
             </ul>
           </article>
 
@@ -357,18 +363,100 @@
           </div>
 
           <div class="filter-group" role="group" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn active" data-filter="all">All (10)</button>
-            <button type="button" class="filter-btn" data-filter="ml">AI &amp; ML (4)</button>
+            <button type="button" class="filter-btn active" data-filter="all">All (12)</button>
+            <button type="button" class="filter-btn" data-filter="ml">AI &amp; ML (6)</button>
             <button type="button" class="filter-btn" data-filter="data">Data &amp; BI (6)</button>
           </div>
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <!-- Project 1: Computer Vision Agent -->
+          <!-- Project 1: VisionLab -->
+          <article class="card project-card" data-category="ml">
+            <div class="project-top">
+              <span class="category-badge">Computer Vision &amp; Interactive EdTech</span>
+              <span class="project-num mono">P01</span>
+            </div>
+            <h3 class="project-title">VisionLab (vision_lab)</h3>
+            <p class="project-summary">
+              Interactive, multi-page educational web app for learning computer vision through live pixel math,
+              <strong>OpenCV (Python)</strong> via a <strong>FastAPI</strong> parity backend, tutorials, and graded challenges.
+            </p>
+            <ul class="project-bullets">
+              <li>Covers Units 1–5 with 19 dedicated topic tutorials, interactive Quick Check quizzes, 13 graded challenges, and 32 persistent progress checkpoints.</li>
+              <li>Built raw-RGBA <code>POST /api/process</code> parity pipeline using <code>BORDER_REFLECT_101</code>, AbortController latest-wins previews, and split/side-by-side PNG export.</li>
+              <li>Includes automated GitHub Actions CI running TypeScript typecheck, Vitest unit tests, production Vite build, and backend pytest fixture parity checks.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>19 Topic Tutorials</span>
+              <span>13 Challenges</span>
+              <span>FastAPI + OpenCV</span>
+              <span>CI (Vitest + pytest)</span>
+            </div>
+            <ul class="tech-list">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Vite</li>
+              <li>Tailwind</li>
+              <li>FastAPI</li>
+              <li>OpenCV</li>
+              <li>NumPy</li>
+              <li>Docker</li>
+              <li>Vitest</li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/aypx6/vision_lab" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                View Repository ↗
+              </a>
+              <span class="project-note">MIT · CI Passing</span>
+            </div>
+          </article>
+
+          <!-- Project 2: DupFinder -->
+          <article class="card project-card" data-category="ml">
+            <div class="project-top">
+              <span class="category-badge">Media Utility &amp; FastAPI Backend</span>
+              <span class="project-num mono">P02</span>
+            </div>
+            <h3 class="project-title">DupFinder (dupfinder v3.0.0)</h3>
+            <p class="project-summary">
+              Fast, lightweight exact-duplicate image and video finder backed by <strong>FastAPI</strong>, a CLI, and a
+              minimalist single-workspace web UI with zero false positives.
+            </p>
+            <ul class="project-bullets">
+              <li>3-stage exact pipeline: byte-size pre-filter, 64 KiB partial <code>blake2b</code> hash, and full streaming SHA-256 verification across images and videos.</li>
+              <li>Multi-folder scanning with smart Auto-Keep rules (<code>shortest_path</code>, <code>oldest</code>, <code>primary_folder</code>), side-by-side compare, and JSON/CSV export.</li>
+              <li>Dry-run preview, reversible quarantine (<code>manifest.json</code>), non-overwriting restore, and GitHub Actions CI on Python 3.12 &amp; 3.13.</li>
+            </ul>
+            <div class="pipeline-strip" aria-label="Workflow pipeline">
+              <span>Size Filter</span>
+              <span>blake2b (64 KiB)</span>
+              <span>Streaming SHA-256</span>
+              <span>Quarantine UI</span>
+            </div>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Pydantic</li>
+              <li>Pillow</li>
+              <li>SHA-256</li>
+              <li>CLI</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/aypx6/dupfinder" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                View Repository ↗
+              </a>
+              <span class="project-note">MIT · v3.0.0 · CI Passing</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Computer Vision Agent -->
           <article class="card project-card" data-category="ml">
             <div class="project-top">
               <span class="category-badge">Computer Vision &amp; Full-Stack AI</span>
-              <span class="project-num mono">P01</span>
+              <span class="project-num mono">P03</span>
             </div>
             <h3 class="project-title">Computer Vision Agent (CVA Studio)</h3>
             <p class="project-summary">
@@ -402,7 +490,7 @@
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
                 View Repository ↗
               </a>
-              <span class="project-note">MIT / Apache-2.0</span>
+              <span class="project-note">Apache-2.0 · CI Passing</span>
             </div>
           </article>
 
@@ -410,7 +498,7 @@
           <article class="card project-card" data-category="ml">
             <div class="project-top">
               <span class="category-badge">AI Decision Support &amp; Backend</span>
-              <span class="project-num mono">P02</span>
+              <span class="project-num mono">P04</span>
             </div>
             <h3 class="project-title">CV Evaluation Framework (cv_evaluator)</h3>
             <p class="project-summary">
@@ -442,7 +530,7 @@
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
                 View Repository ↗
               </a>
-              <span class="project-note">Decision-Support Beta</span>
+              <span class="project-note">MIT · CI Passing</span>
             </div>
           </article>
 
@@ -450,7 +538,7 @@
           <article class="card project-card" data-category="ml">
             <div class="project-top">
               <span class="category-badge">Computer Vision &amp; ANN</span>
-              <span class="project-num mono">P03</span>
+              <span class="project-num mono">P05</span>
             </div>
             <h3 class="project-title">Fruit Classification via Computer Vision &amp; ANN</h3>
             <p class="project-summary">
@@ -484,7 +572,7 @@
           <article class="card project-card" data-category="ml">
             <div class="project-top">
               <span class="category-badge">NLP Clustering &amp; BI</span>
-              <span class="project-num mono">P04</span>
+              <span class="project-num mono">P06</span>
             </div>
             <h3 class="project-title">Scopus Research Problem Discovery &amp; BI</h3>
             <p class="project-summary">
@@ -521,7 +609,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">Business Intelligence</span>
-              <span class="project-num mono">P05</span>
+              <span class="project-num mono">P07</span>
             </div>
             <h3 class="project-title">Loan Default Data Analysis</h3>
             <p class="project-summary">
@@ -556,7 +644,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">T-SQL &amp; Business Intelligence</span>
-              <span class="project-num mono">P06</span>
+              <span class="project-num mono">P08</span>
             </div>
             <h3 class="project-title">Store Inventory &amp; Demand Analytics</h3>
             <p class="project-summary">
@@ -592,7 +680,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">Business Intelligence</span>
-              <span class="project-num mono">P07</span>
+              <span class="project-num mono">P09</span>
             </div>
             <h3 class="project-title">Housing Data Analysis</h3>
             <p class="project-summary">
@@ -627,7 +715,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">T-SQL &amp; Tableau</span>
-              <span class="project-num mono">P08</span>
+              <span class="project-num mono">P10</span>
             </div>
             <h3 class="project-title">Student Depression Data Analysis</h3>
             <p class="project-summary">
@@ -662,7 +750,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">Business Intelligence</span>
-              <span class="project-num mono">P09</span>
+              <span class="project-num mono">P11</span>
             </div>
             <h3 class="project-title">UPI Transactions Analytics Dashboard</h3>
             <p class="project-summary">
@@ -697,7 +785,7 @@
           <article class="card project-card" data-category="data">
             <div class="project-top">
               <span class="category-badge">Business Intelligence</span>
-              <span class="project-num mono">P10</span>
+              <span class="project-num mono">P12</span>
             </div>
             <h3 class="project-title">Insurance Data Analysis (Prism Insurance)</h3>
             <p class="project-summary">
@@ -808,7 +896,7 @@
         <div class="section-header">
           <span class="section-index">06 // CONNECT</span>
           <h2 class="section-title">Get in Touch</h2>
-          <p class="section-subtitle">Open to AI/ML internships, data analytics projects, and collaborative research opportunities.</p>
+          <p class="section-subtitle">Dehradun, India · Open to AI/ML internships, data analytics projects, and collaborative research opportunities.</p>
         </div>
 
         <div class="contact-grid">
