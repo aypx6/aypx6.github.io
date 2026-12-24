@@ -106,7 +106,6 @@ B.Tech AI & ML student with a strong foundation in Artificial Intelligence, Mach
 ### Additional Repositories
 - **[aypx6.github.io](https://github.com/aypx6/aypx6.github.io)** — This responsive dark/light static developer portfolio site (`HTML`, `CSS`, `JavaScript`).
 - **[monthly_expense_tracker](https://github.com/aypx6/monthly_expense_tracker)** — Monthly expense tracker built with `Python` and `SQLite`.
-- **[stack_commands](https://github.com/aypx6/stack_commands)** — Interactive `C++` stack implementation with customizable capacity.
 
 ---
 
